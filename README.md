@@ -106,6 +106,12 @@ A real-time communication app for private and group video calls.
 ## GitHub statistics
 
 <p align="center">
-  <img width="49%" alt="Rafi Sakib's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=samiursakib&amp;show_icons=true&amp;card_width=400&amp;line_height=24&amp;theme=github_dark&amp;hide_border=true&amp;hide_rank=true">
-  <img width="49%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiursakib&amp;layout=compact&amp;card_width=400&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=samiursakib&amp;show_icons=true&amp;card_width=400&amp;line_height=24&amp;theme=github_dark&amp;hide_border=true&amp;hide_rank=true">
+    <img width="49%" alt="Rafi Sakib's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=samiursakib&amp;show_icons=true&amp;card_width=400&amp;line_height=24&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da&amp;hide_border=true&amp;hide_rank=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=samiursakib&amp;layout=compact&amp;card_width=400&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8">
+    <img width="49%" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samiursakib&amp;layout=compact&amp;card_width=400&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da&amp;hide_border=true&amp;langs_count=8">
+  </picture>
 </p>
