@@ -1,10 +1,11 @@
 <h1 align="center">Hi, I'm Rafi Sakib 👋</h1>
 <p align="center"><strong>Software Engineer · Backend Engineering · Distributed Systems</strong><br>Dhaka, Bangladesh</p>
 <p align="center">
+  <a href="mailto:rafisamiur@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/rafi-sakib/">LinkedIn</a> ·
-  <a href="https://portfolio-six-pi-92.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/samiursakib">GitHub</a> ·
   <a href="https://stackoverflow.com/users/13264167/rafi-sakib">Stack Overflow</a> ·
-  <a href="mailto:rafisamiur@gmail.com">Email</a>
+  <a href="https://portfolio-six-pi-92.vercel.app/">Portfolio</a>
 </p>
 
 ## About me
